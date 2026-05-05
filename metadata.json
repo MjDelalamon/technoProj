@@ -1,0 +1,6 @@
+{
+  "name": "IntegriPOS",
+  "description": "A mobile-based Point of Sale system for small businesses, featuring inventory tracking, customer loyalty programs, and sales analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
